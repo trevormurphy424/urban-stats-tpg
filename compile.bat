@@ -1,0 +1,1 @@
+start "compiler" ./venv/Scripts/python.exe -m nuitka check_score.py --mode=standalone --include-data-files=data/zips.sqlite=data/zips.sqlite
