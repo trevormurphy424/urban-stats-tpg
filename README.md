@@ -2,6 +2,9 @@
 *This is currently in early stage development, and as such runs exclusively through the command-line. I aim to make this
 an installable python package among other things, but for now it is just an authoritative score check.*
 
+The authoritative source for this repo is https://us-dev.geoutils.us/mystictoad/urban-stats-tpg. Any reference on Github
+is strictly read-only and a clone. Find releases at https://us-dev.geoutils.us/mystictoad/urban-stats-tpg/releases.
+
 ### To Do's:
 - Include a spreadsheet generator
 - More comprehensive compatibility layer
