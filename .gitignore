@@ -9,7 +9,6 @@ check_score.build/*
 *.json
 decode_zips.py
 info.txt
-compile.bat
 command.txt
 
 .idea/*
