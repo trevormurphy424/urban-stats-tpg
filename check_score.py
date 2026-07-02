@@ -10,6 +10,7 @@ import sys
 import os
 import shutil
 from get_database import download
+from time import sleep
 
 APP_NAME = "Urbanstats Score Checker"
 
@@ -117,7 +118,7 @@ cur.execute("SELECT longname FROM zip_percentiles")
 zips = [row[0] for row in cur.fetchall()]
 
 
-category_completer = WordCompleter(column_names, ignore_case=True)
+category_completer = WordCompleter(column_names, ignore_case=True, sentence=True)
 zip_completer = WordCompleter(zips, ignore_case=True)
 
 
@@ -236,7 +237,7 @@ def main():
 main()
 print()
 print("Cache saved to " + str(CACHE_PATH))
-input()
+sleep(3)
 
 
 con.close()
