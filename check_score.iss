@@ -1,8 +1,8 @@
 [Setup]
 AppName=Urbanstats Score Checker
 AppVersion=1.0
-DefaultDirName={pf}\us_score_checker
-DefaultGroupName=us_score_checker
+DefaultDirName={pf}\Urbanstats Score Checker
+DefaultGroupName=Urbanstats Score Checker
 OutputDir=installer_output
 OutputBaseFilename=Urbanstats_Score_Checker_Win_AMD64
 Compression=lzma
@@ -12,9 +12,9 @@ SolidCompression=yes
 Source: "check_score.dist\*"; DestDir: "{app}"; Flags: recursesubdirs createallsubdirs
 
 [Icons]
-Name: "{group}\US Score Check"; Filename: "{app}\check_score.exe"
-Name: "{commondesktop}\US Score Check"; Filename: "{app}\check_score.exe"; Tasks: desktopicon
-Name: "{group}\US Score Check (Uninstall)"; Filename: "{uninstallexe}"
+Name: "{group}\Urbanstats Score Check"; Filename: "{app}\check_score.exe"
+Name: "{commondesktop}\Urbanstats Score Check"; Filename: "{app}\check_score.exe"; Tasks: desktopicon
+Name: "{group}\Uninstall Urbanstats Score Checker"; Filename: "{uninstallexe}"
 
 [Tasks]
 Name: "desktopicon"; Description: "Create desktop shortcut"; Flags: unchecked
