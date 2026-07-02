@@ -14,10 +14,13 @@ Source: "check_score.dist\*"; DestDir: "{app}"; Flags: recursesubdirs createalls
 [Icons]
 Name: "{group}\US Score Check"; Filename: "{app}\check_score.exe"
 Name: "{commondesktop}\US Score Check"; Filename: "{app}\check_score.exe"; Tasks: desktopicon
-Name: "{group}\Uninstall US Score Check"; Filename: "{uninstallexe}"
+Name: "{group}\US Score Check (Uninstall)"; Filename: "{uninstallexe}"
 
 [Tasks]
 Name: "desktopicon"; Description: "Create desktop shortcut"; Flags: unchecked
 
 [Run]
 Filename: "{app}\check_score.exe"; Description: "Launch Score Check Utility"; Flags: nowait postinstall skipifsilent
+
+[UninstallDelete]
+Type: filesandordirs; Name: "{localappdata}/Urbanstats Score Checker"
