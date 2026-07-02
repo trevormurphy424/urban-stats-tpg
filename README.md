@@ -8,7 +8,10 @@ an installable python package among other things, but for now it is just an auth
 - Website compatibility???
 
 ## Development:
-The database will auto-install from the website mirror if pulled directly from the repo. Otherwise, everything should be self explanatory.
+The database will auto-install from the website mirror if pulled directly from the repo. Otherwise, everything should be self-explanatory.
+The installer file is created by default with Inno Installer, but for testing just using Nuitka (via `compile.bat`) should be
+sufficient. This will still place files into the `%LOCALAPPDATA%` folder, so ensure you delete that after execution if system impact
+matters.
 
 ## Installation:
 If you use a release, the installer will create a `US Score Checker` program on your system. This comes bundled with an 
