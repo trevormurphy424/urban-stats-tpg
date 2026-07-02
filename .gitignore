@@ -1,0 +1,16 @@
+venv/*
+urbanstats/
+installer_output/
+densitydb.github.io/
+check_score.dist/*
+check_score.build/*
+*.cmd
+*.exe
+*.json
+decode_zips.py
+info.txt
+compile.bat
+command.txt
+
+.idea/*
+__pycache__/*
