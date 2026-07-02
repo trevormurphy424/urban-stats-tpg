@@ -1,6 +1,6 @@
 [Setup]
 AppName=Urbanstats Score Checker
-AppVersion=1.0
+AppVersion=0.1.0
 DefaultDirName={pf}\us_score_checker
 DefaultGroupName=us_score_checker
 OutputDir=installer_output
