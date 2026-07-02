@@ -226,7 +226,7 @@ def main():
 
     print(
         f"\nScore: {score}\n"
-        f"ZIP {check_zip} compared to {target_zip}\n"
+        f"\nZIP {check_zip} compared to {target_zip}\n"
         f"Categories: {headers}"
     )
 
@@ -235,8 +235,8 @@ def main():
 # ENTRY
 # ----------------------------
 main()
-print()
-print("Cache saved to " + str(CACHE_PATH))
+# print()
+# print("Cache saved to " + str(CACHE_PATH))
 sleep(3)
 
 
